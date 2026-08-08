@@ -6,6 +6,13 @@
 <br />
 
 # <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/shield-halved.svg" width="36" /> **WEB HACKER TEAM**
+
+<div align="center">
+$ whoami
+>> Cybersecurity Research Collective | Est. 2024
+>> We break things to make them stronger.
+</div>
+
 <div style="display: flex; justify-content: center; gap: 10px; margin: 15px 0; flex-wrap: wrap;">
   <img src="https://img.shields.io/badge/%F0%9F%93%8D_CHINA-000?style=for-the-badge&logo=location-dot&logoColor=red&labelColor=000" alt="Location: China" />
   <img src="https://img.shields.io/badge/STATUS-HUNTING-00ff00?style=for-the-badge&logo=target&logoColor=00ff00&labelColor=000" alt="Status: Hunting" />
@@ -117,7 +124,7 @@
 pie title CVE Severity Distribution
     "🔴 High (12)" : 12
     "🟡 Medium (9)" : 9
-    "🟢 Low (1)" : 1
+    "🟢 Low (2)" : 2
 ```
 
 **Top 5 Affected Products**
