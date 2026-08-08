@@ -68,10 +68,10 @@ $ whoami
 
 ---
 
-## 📂 CVE DATABASE
+## Our CVEs
 
 <details open>
-<summary><b>📋 Click to collapse | View All Vulnerability Records (22 Total)</b></summary>
+<summary><b> Click to collapse | View All Vulnerability Records (22 Total)</b></summary>
 
 <br />
 
@@ -101,6 +101,7 @@ $ whoami
 | [![CVE](https://img.shields.io/badge/CVE--2026--40536-medium?style=flat-square)](https://cve.org/CVERecord/SearchResults?query=CVE-2026-40536) | Path Traversal | Synology DSM | 🟡 |
 | [![CVE](https://img.shields.io/badge/CVE--2026--46686-medium?style=flat-square)](https://cve.org/CVERecord/SearchResults?query=CVE-2026-46686) | Cross-Site Scripting | emlog/emlog | 🟡 |
 | [![CVE](https://img.shields.io/badge/CVE--2026--46687-high?style=flat-square)](https://cve.org/CVERecord/SearchResults?query=CVE-2026-46687) | Local File Inclusion | emlog/emlog | 🔴 |
+| [![CVE](https://img.shields.io/badge/CVE--2026--62858-low?style=flat-square)](https://cve.org/CVERecord/SearchResults?query=CVE-2026-62858) | Path Traversal | YOURLS | 🟢 |
 
 </div>
 
