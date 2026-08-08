@@ -6,13 +6,13 @@
 <br />
 
 # <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/shield-halved.svg" width="36" /> **WEB HACKER TEAM**
-
+<div align="center">
 ```
 $ whoami
 >> Cybersecurity Research Collective | Est. 2024
 >> We break things to make them stronger.
 ```
-
+</div>
 <div style="display: flex; justify-content: center; gap: 10px; margin: 15px 0; flex-wrap: wrap;">
   <img src="https://img.shields.io/badge/%F0%9F%93%8D_CHINA-000?style=for-the-badge&logo=location-dot&logoColor=red&labelColor=000" alt="Location: China" />
   <img src="https://img.shields.io/badge/STATUS-HUNTING-00ff00?style=for-the-badge&logo=target&logoColor=00ff00&labelColor=000" alt="Status: Hunting" />
@@ -27,7 +27,7 @@ $ whoami
 ---
 
 > [!IMPORTANT]
-> **We are hunting for 0-day hunters.** If you specialize in Web / Binary / IoT vulnerability discovery, reach out to us via the email below.
+> If you specialize in Web / Binary / IoT vulnerability discovery, reach out to us via the email below. Currently, our team consists of two members: Searat and Izut. **We welcome your joining our team.**
 
 ---
 
