@@ -152,20 +152,3 @@ xychart-beta
 | `web_hacker@163.com` | [@Web-Hacker-Team](https://github.com/Web-Hacker-Team) |
 
 </div>
-
----
-
-<div align="center">
-
-<br />
-
-```
-┌────────────────────────────────────────────────┐
-│  ⚡ We hack for security, not for chaos. ⚡   │
-│  Thanks for visiting our digital playground.  │
-└────────────────────────────────────────────────┘
-```
-
-<img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/terminal.svg" width="16" /> <sub>root@webhacker:~# exit</sub>
-
-</div>
