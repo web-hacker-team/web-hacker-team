@@ -8,7 +8,8 @@
 # <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/shield-halved.svg" width="36" /> **WEB HACKER TEAM**
 
 ```
-Please note that we do not accept vulnerability reports from any vendor that, for any reason, block objective facts.
+Please note that we publicly disclose vulnerability reports from any vendor that, for any reason, blocks objective facts — especially those who apparently believe security risks are someone else's problem.
+
 ```
 
 <div style="display: flex; justify-content: center; gap: 10px; margin: 15px 0; flex-wrap: wrap;">
