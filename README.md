@@ -8,9 +8,7 @@
 # <img src="https://raw.githubusercontent.com/FortAwesome/Font-Awesome/6.x/svgs/solid/shield-halved.svg" width="36" /> **WEB HACKER TEAM**
 
 ```
-$ whoami
->> Cybersecurity Research Collective | Est. 2024
->> We break things to make them stronger.
+Please note that we do not accept vulnerability reports from any vendor that, for any reason, block objective facts.
 ```
 
 <div style="display: flex; justify-content: center; gap: 10px; margin: 15px 0; flex-wrap: wrap;">
